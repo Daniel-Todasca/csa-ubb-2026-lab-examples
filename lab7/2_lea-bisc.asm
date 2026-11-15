@@ -24,7 +24,7 @@ segment code use32 class=code
         ; cast BX to EBX - unsigned
         and EBX, 0xFFFFh
         ; if we wanted the signed version, we would have to use cwde
-        mov EAX, [EBX * 5 + 2]
+        lea EAX, [EBX * 5 + 2]
         ; result is in EAX
         
         ; EBX * 5 + 2 = EBX + EBX * 4 + 2

@@ -33,7 +33,7 @@ segment code use32 class=code
 
             mov ESI, 0
             loop_through_B:
-                cmp ESI, len1 
+                cmp ESI, len2 
                 jge loop_through_B_end
                 mov AL, [B + ESI]
                 inc ESI
@@ -41,7 +41,7 @@ segment code use32 class=code
                 add AL, BL
 
                 stosb ; put that into the result
-            loop loop_through_B
+            jmp loop_through_B
             loop_through_B_end:
             
             pop ECX
